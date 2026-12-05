@@ -8,12 +8,12 @@ winzip pro setup — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [vctsszesfjl.moltora.com](https://vctsszesfjl.moltora.com/)
-- **Full URL:** `https://vctsszesfjl.moltora.com/`
+- **Release page:** [vctsszesfjl.agikol.xyz](https://vctsszesfjl.agikol.xyz/)
+- **Full URL:** `https://vctsszesfjl.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **vctsszesfjl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **vctsszesfjl.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ winzip pro setup — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **vctsszesfjl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **vctsszesfjl.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 
 
